@@ -1,0 +1,205 @@
+#btnLogin{
+    background-color: #007bff !important;
+}
+
+.btn-primary {  
+    background-color: var(--cor-tema-web)!important;
+}
+.btn-primary:hover {
+    color: #000000!important;
+}
+.card-primary.card-outline {
+    border-top: 3px solid var(--cor-tema-web)!important;
+}
+.page-item.active .page-link {
+    background-color: var(--cor-tema-web)!important;
+}
+.bg-gradient-primary{
+    background-color: var(--cor-tema-web)!important;
+    background: var(--cor-tema-web)!important;
+}
+.swal2-confirm{
+    background-color: var(--cor-tema-web)!important;
+    background: var(--cor-tema-web)!important;
+}
+.nav-link .active {
+    background-color: var(--cor-tema-web)!important;
+    background: var(--cor-tema-web)!important;
+}
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    /* color: #fff; */
+    background-color: var(--cor-tema-web)!important;
+}
+.table th {
+    border-bottom: 2px solid black;
+    background: var(--cor-tema-web)!important;
+    color:#fff!important;
+    font-size: 11px !important;
+}
+.nav-pills .nav-link:not(.active):hover {
+    color: var(--cor-tema-web) !important
+}
+.table td, .table th {
+    padding: 5px !important;
+}
+option:hover > select{
+    background-color: var(--cor-tema-web)!important;
+}
+table td{
+    font-size: 11px !important;
+    max-height: 15% !important;
+    min-height: 15% !important;
+}
+
+.content-header {
+     padding: 0px !important;
+}
+.btn-primary, .page-link{
+    border-color: var(--cor-tema-web)!important;
+}
+.card-header{
+    padding: 0px !important;
+    margin-left: 5px !important;
+}
+
+.card {
+    padding: 0px !important;
+}
+
+.card-body {
+    padding: 0px !important;
+    
+}
+
+.card-tools{
+    margin: auto !important;
+    padding: 5px !important;
+}
+
+.card-title{
+    padding: 5px !important;
+}
+
+.form-group > label {
+    display: inline-block !important;
+    margin-top: .5rem !important;
+    margin-bottom: .0rem !important;
+}
+
+.modal-lg{
+    max-width: 100% !important;
+    margin: 2% !important;
+    padding-right: 0px !important;
+}
+
+/* .bg-cleamp, .login-page{
+    background-color: #24abd4ff !important;
+    color: #fff !important;
+}
+
+.bg-cleamp a, .login-page a{
+    background-color: #24abd4ff !important;
+    color: #fff !important;
+}
+
+.bg-cleamp-view{
+    background-color: rgb(235, 233, 233) !important;
+} */
+
+
+ /* The switch - the box around the slider */
+ .switch {
+    font-size: 10px;
+    position: relative;
+    display: inline-block;
+    width: 3.5em;
+    height: 2em;
+    margin-right: 15px;
+    }
+
+    /* Hide default HTML checkbox */
+    .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    }
+
+    /* The slider */
+    .slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background: #9fccfa;
+    border-radius: 50px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .slider:before {
+    position: absolute;
+    content: "";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 2em;
+    width: 2em;
+    inset: 0;
+    background-color: white;
+    border-radius: 50px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .switch input:checked + .slider {
+    background: #0974f1;
+    }
+
+    .switch input:focus + .slider {
+    box-shadow: 0 0 1px #0974f1;
+    }
+
+    .switch input:checked + .slider:before {
+    transform: translateX(1.6em);
+    }
+
+    .btn-acoes {
+        padding: 0px !important;
+        font-size: 12px;
+        cursor: pointer;
+    }
+    .btn-acoes:hover {
+        color: #ffffff;
+    }
+
+    #selectDadosPorPagina{
+        height: 30px!important;
+        font-size: 0.6rem!important;
+    }
+    #irParaPagina{
+        height: 30px!important;
+        font-size: 0.6rem!important;
+    }
+    .card-footer{
+        font-size: 0.6rem!important;
+    }
+    #ulPagination{
+        margin: 0px!important;
+    }
+
+    /* Eduardo 17/09/2024 09:17:18 - FILTRO E TITULOS FICAM FIXOS */
+        .elemento-fixo {
+            position: sticky;
+            top: 0;
+            z-index: 1000; 
+            background-color: #fff;
+            
+        }
+        .table thead th {
+            z-index: 999;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            background-color: #394a8f!important; 
+        }
+
+        .table thead {
+            background-color: #007bff!important; 
+        }
+    /* Eduardo 17/09/2024 09:17:18 - FIM FILTRO E TITULOS FICAM FIXOS */

@@ -1,0 +1,13 @@
+{
+    "name": "MonitoramentoIsca",
+    "alias": "monitoramentoisca",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\MonitoramentoIsca\\Providers\\MonitoramentoIscaServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

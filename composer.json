@@ -1,0 +1,20 @@
+{
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Modules\\": "Modules/"
+        },
+        "files": ["../../1.GLOBAL/vendor/autoload.php","padrao/padraoProjeto.php"]
+    },
+    "require": {
+        "fullcalendar/fullcalendar": "3.10",
+        "jenssegers/agent": "^2.6"
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true,
+            "oomphinc/composer-installers-extender": true,
+            "robloach/component-installer": true
+        }
+    }
+}

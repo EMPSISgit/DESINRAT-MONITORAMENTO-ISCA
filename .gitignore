@@ -1,0 +1,9 @@
+.log
+.env
+/storage/logs/laravel.log
+/storage/framework/views/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/public/upload/*
+/public/images/background-login.jpg
+.zip**/events-gcal.js

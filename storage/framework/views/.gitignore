@@ -1,0 +1,5 @@
+# Ignora tudo dentro da pasta
+*
+
+# Mas não ignora o próprio .gitignore
+!.gitignore
